@@ -1,0 +1,19 @@
+metric,value,value_pct,note
+topics_crawled,8179,"forum /c/antigravity/64, full pagination"
+posts_crawled,34309,includes the OP and all replies
+of_which_replies,26130,76.2
+topics_excluded,45,2 announcement/category topics + 43 MCP ads
+analysis_denominator,8134,"after cleaning, in_scope=1"
+issue_family_count,48,regex rules; includes 1 merged family
+topics_in_any_family,5272,64.8
+zero_reply_topics,2534,31.2,topics with no visible reply post (post_number > 1); not from topics.reply_count
+staff_touched_topics,1216,14.9,"topics with a reply from an account whose user_title contains ""Google"""
+mod_touched_topics,485,6.0,topics with a reply from a staff / admin / moderator flagged account
+staff_or_mod_touched_topics,1693,20.8,union of the two rows above (a topic can carry both tiers)
+officially_solved_topics,46,0.57,denominator in_scope=1; 47 including excluded topics
+unresolved_or_closed_topics,7513,92.4
+final_state:unresolved,7464,91.8,REPORT table T5
+final_state:community_solved,318,3.9,REPORT table T5
+final_state:workaround_only,257,3.2,= sum of fix_workaround_only in 05
+final_state:closed_unresolved,49,0.6,REPORT table T5
+crawl_period,2025-11-20 → 2026-11-30,UTC dates

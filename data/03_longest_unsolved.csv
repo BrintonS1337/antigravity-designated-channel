@@ -1,0 +1,23 @@
+issue,name,topics,authors,mapped_topics,first,last,span,months,unsolved,solved,unsolved_pct,no_reply_topics,no_reply_pct,g_pct,active30,evidence_tid,evidence_title,evidence_date,evidence_g_posts,evidence_fams
+quota_lockout,Quota lockout / ghost lockout,744,689,562,2025-11-20,2026-11-30,375,13,739,5,99.3,180,32.0,31.7,91,118146,Cooldown time set to 3 days and the only thing it did today was create an implem,2026-01-23,0,1
+general_complaint,Generalized complaint / unusable,288,270,288,2025-11-25,2026-11-30,370,13,285,3,99.0,87,30.2,19.4,34,117001,Antigravity is not working today,2026-01-22,0,1
+feature_request,Feature request (unimplemented),166,148,166,2025-11-27,2026-11-30,368,12,166,0,100.0,85,51.2,19.3,80,116597,Feature Request: Enhanced Token Usage Metrics and Real-time Visibility in Antigr,2026-01-22,0,1
+black_screen,Black screen / fails to start,84,84,64,2025-11-26,2026-11-29,368,13,84,0,100.0,22,34.4,9.5,22,133115,M5 MacBook Pro — persistent black screen bug on … even with known fixes ap,2026-03-16,0,1
+safety_filter_fp,Safety filter false positive,347,337,301,2025-12-01,2026-11-30,364,12,347,0,100.0,84,27.9,16.4,237,137781,False Positive Suspension: Antigravity Account Access Denied (Error 403),2026-04-03,0,1
+cli_auth_persist,CLI session not persisted,199,198,73,2025-12-01,2026-11-29,363,12,199,0,100.0,29,39.7,3.5,83,145562,Antigravity CLI displays auth URL with spaces and carriage returns,2026-05-19,0,1
+update_fail,Update / install failure,94,93,59,2025-12-01,2026-11-26,360,12,91,3,96.8,14,23.7,29.8,9,118215,Update antigravity error,2026-01-23,0,1
+account_ineligible_generic,Account ineligible,313,309,313,2025-12-10,2026-11-30,355,12,310,3,99.0,89,28.4,8.3,164,122895,"""You are ineligible for higher rate limits through a Google AI plan at this time",2026-02-13,0,1
+login_generic,Cannot log in,279,273,279,2025-12-10,2026-11-30,355,12,277,2,99.3,65,23.3,24.7,47,111646,Antigravity login issue!,2025-12-10,0,1
+data_loss,Session / file loss,124,121,74,2025-12-11,2026-11-30,354,12,123,1,99.2,15,20.3,27.4,17,137828,Conversation missing and not loading …,2026-04-03,0,1
+quota_reset_wrong,Quota reset time wrong,432,406,313,2025-12-12,2026-11-30,353,12,429,3,99.3,93,29.7,28.0,80,130121,[BUG] Google AI Pro Subscriber Showing 99-Hour Weekly Reset Instead of 5-Hour Cy,2026-03-09,0,1
+billing_charge,Billing / refund / payment failure,268,251,115,2025-12-12,2026-11-30,353,12,265,3,98.9,36,31.3,26.5,72,135093,Google rejected refund over AI pro plan,2026-03-21,0,1
+language_server_procs,language_server process accumulation,190,185,115,2025-12-12,2026-11-29,352,12,186,4,97.9,28,24.3,14.2,69,178475,"Malicious extension warning in Antigravity IDE ""language_server_windows_x64.exe",2026-08-16,0,1
+model_missing_generic,Model missing (generic),396,385,287,2025-12-16,2026-11-30,349,12,393,3,99.2,62,21.6,15.9,224,127830,"Appeal: Normal development model quota locked for 5 days, please help me",2026-03-02,0,1
+starter_quota_desync,Paid still Starter Quota,497,494,431,2025-12-30,2026-11-30,335,11,496,1,99.8,149,34.6,9.9,368,127384,Title: [CRITICAL] Entitlement Sync Failure: Workspace Enterprise Plus vs. Antigr,2026-02-27,0,1
+loading_stuck,Loading / startup hang,46,46,46,2025-12-30,2026-11-30,335,12,46,0,100.0,17,37.0,13.0,8,116983,Antigravity is stuck on the loading screen and not opening properly,2026-01-22,0,1
+agent_terminated,Agent terminated,302,280,247,2025-12-29,2026-11-28,334,12,298,4,98.7,54,21.9,21.5,39,114946,"Antigravity IDE Agent execution terminated"" on Main Account (Account-Specific)",2026-01-12,0,1
+error_429,429 RESOURCE_EXHAUSTED,252,240,180,2026-01-04,2026-11-28,328,11,249,3,98.8,42,23.3,15.1,68,121321,"Blocking 429 & Crash Loop: Account-Specific ""Missing Module"" Error (Server-Side ",2026-02-04,0,1
+multi_account_flag,Multi-account / automation false flag,112,110,66,2026-01-17,2026-11-30,317,11,112,0,100.0,22,33.3,20.5,46,175537,Having multiple accounts in Antigravity to handle quota exceeding,2026-07-20,0,1
+memory_leak,Memory leak,59,59,44,2026-01-16,2026-11-25,313,11,59,0,100.0,12,27.3,13.6,14,127409,Antigravity memory usage,2026-02-27,0,1
+tos_ban_appeal,ToS ban + appeal,1066,1019,970,2026-01-22,2026-11-30,312,11,1064,2,99.8,279,28.8,19.6,804,128668,Appeal Request: Antigravity access suspension,2026-03-04,0,1
+server_capacity,Server overload / capacity,115,108,115,2026-01-27,2026-11-24,301,9,115,0,100.0,42,36.5,11.3,5,119410,UNAVAILABLE (code 503): No capacity available for model claude-opus-4-5-thinking,2026-01-27,0,1

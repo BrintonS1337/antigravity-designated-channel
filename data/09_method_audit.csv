@@ -1,0 +1,85 @@
+idx,group,topic_id,title,verdict,note,counted_as
+1,family:tos_ban_appeal,198321,Appeal request: Antigravity / Gemini CLI ToS suspension – requesting manual review,T,,correct
+2,family:tos_ban_appeal,199932,Appeal To restore Account Service,T,,correct
+3,family:tos_ban_appeal,198489,[Appeal] Antigravity Account Disabled / 403 ToS Restriction - Request for Manual Review,T,,correct
+4,family:tos_ban_appeal,199873,Service Disabled for violation of ToS,T,,correct
+5,family:tos_ban_appeal,198926,False-Positive ToS Restriction During Local C-SDK Integration (Error ID: b560c865-3005-4154-8f41-a37112d0b167-,T,,correct
+6,family:gemini4_locked_family,191653,Active Google AI Pro Subscriber Through Jio — Why Have All Advanced Coding Models Disappeared From My Antigrav,T,,correct
+7,family:gemini4_locked_family,189674,"Unsolved ""You are ineligible for higher rate limits through a Google AI plan at this time""",B,,borderline
+8,family:gemini4_locked_family,206360,Thinking effort submenu (>) missing in Antigravity App model picker (Windows),F,Model-picker submenu missing; not an entitlement lock (the regex matches any model name),wrong
+9,family:gemini4_locked_family,207254,"Paid $199/mo Google AI Plan Not Recognized on Antigravity (""Account Ineligible"" for 2 Weeks)",T,,correct
+10,family:gemini4_locked_family,189943,Request Gemini 4 Argon Access for Jio Google AI Pro Subscribers,B,,borderline
+11,family:quota_lockout,130868,Antigravity Limit Issues,T,,correct
+12,family:quota_lockout,126498,[URGENT] Business Ultra Account incorrectly flagged with 142-hour usage limit on Antigravity,T,,correct
+13,family:quota_lockout,132943,Urgent: Stuck in a 7-Day Cooldown Loop (Quota Only 40% Refreshed Without Usage),T,,correct
+14,family:quota_lockout,119004,Pro Plan Infinite Lockout Loop? (5-day wait reset immediately to another 5 days),T,,correct
+15,family:quota_lockout,139114,[URGENT] Pro Plan Quota Sync Error - Bug AG-859,T,,correct
+16,family:starter_quota_desync,206200,[Bug] Active Google AI Pro account stuck on Antigravity Starter Quota (Ineligible error),T,,correct
+17,family:starter_quota_desync,186186,This account is ineligible for higher rate limits through a Google AI plan at this time,F,Subscription expired -> Starter Quota is expected behavior,wrong
+18,family:starter_quota_desync,204346,"Paid Google AI Pro (5 TB, Poland) active, but Antigravity … stays on Starter Quota — please resync entitl",T,,correct
+19,family:starter_quota_desync,204743,"Active Google AI Pro subscription showing ""Starter Quota"" in Antigravity (Payment Profile: <Taiwan>)",T,,correct
+20,family:starter_quota_desync,178248,Pro subscription via Jio missing features (AI Studio & Anti-gravity),T,,correct
+21,family:app_crash,134614,Bug: Server-Side Trajectory Corruption - Unusable for ~1 Week (All Projects Affected),F,Server-side Trajectory corruption; not a client crash,wrong
+22,family:app_crash,188224,"[BUG] App freezes in ""working"" state and loses text/voice input on macOS",T,,correct
+23,family:app_crash,127285,Internal IDE Communication Bottlenecks & Upstream AI Capacity Issues since new versions of Anti Gravity,F,IDE communication bottleneck / 503; not a crash,wrong
+24,family:app_crash,199832,"[Google AI Pro - Windows] Complete Breakdown of Gemini 4 Argon (High) on Nov 12: 10-15 Min Coding Timeouts, ""A",F,,wrong
+25,family:app_crash,149283,Antigravity IDE dumps core on exit/close | node.mojom.NodeService Signal 5 (TRAP),T,,correct
+26,family:quota_drains_fast,174110,Google AI Ultra Max 20x Quota Issue: 20% Weekly Limit Gone in One Hour,T,,correct
+27,family:quota_drains_fast,171390,Google antigravity IDE Quota Days glitch,B,,borderline
+28,family:quota_drains_fast,180907,Antigravity … - 429 Error since last night,F,"Explicitly states ""wasn't quota""",wrong
+29,family:quota_drains_fast,138297,"Critical Bug: Local Language Server crashes cause a retry loop, draining my paid Ultra tokens (Opus 4.6) while",T,,correct
+30,family:quota_drains_fast,173511,Gemini Flash's Quota Has Improved Significantly!,F,"Positive-feedback post on ""Flash quota improvement""",wrong
+31,family:account_ineligible_generic,206298,"Ineligible on all clients (CLI …, desktop …) with empty userTier despite verified age and supported ",T,,correct
+32,family:account_ineligible_generic,187708,Antigravity reports ineligibility after age verification — personal account in Peru,T,,correct
+33,family:account_ineligible_generic,203755,"Antigravity … stuck in ""Further action is required"" loop - browser verification succeeds but get_auth_sta",B,,borderline
+34,family:account_ineligible_generic,205506,Paid Google AI Pro (Google Play) still showing ineligible for Neon/Carbon/Argon,T,,correct
+35,family:account_ineligible_generic,206504,"[Entitlement Desync] Active Google AI Pro subscription showing ""ineligible for higher rate limits"" in Antigrav",T,,correct
+36,family:login_generic,126319,Antigravity login broken only for one Google account: “There was an unexpected issue setting up your account”,T,,correct
+37,family:login_generic,205754,"Antigravity … macOS stuck in ""Further action is required"" — OAuth succeeds, loadCodeAssist returns failur",T,,correct
+38,family:login_generic,179468,[VS Code Extension] Sidebar black screen / agy backend fails OAuth due to proxy & multi-NIC / TUN issues,T,,correct
+39,family:login_generic,188243,"Unable to sign in on Windows 11 (build 26300) — ""x509: certificate signed by unknown authority"" on oauth2.goog",T,,correct
+40,family:login_generic,116961,"Antigravity Models are not loading, even tough my account is successfully logged in i even logout but now i ca",T,,correct
+41,family:non_gemini_unusable,198736,Account (Google AI Ultra / g1-ultra-tier) Missing Claude Opus 5.5 Access - Entitlement Desync,T,,correct
+42,family:non_gemini_unusable,199682,[BUG] Paid Google AI Ultra Family entitlement overridden by active Jio Pro promo — missing Claude Opus 5.5 & S,T,,correct
+43,family:non_gemini_unusable,136251,2 prompts 40% quota gone on claude what is going on? [ULTRA] PLAN,F,Claude quota consumption; not unavailability,wrong
+44,family:non_gemini_unusable,137107,Antigravity - Claude usage limits,F,Claude usage cap; not unavailability,wrong
+45,family:non_gemini_unusable,205446,"Claude Opus 5.5 (High) fails instantly and consumes quota, while Medium effort works fine — Gemini fails witho",T,,correct
+46,family:code_quality_regression,139776,UI regressions in Antigravity: changes card and terminal preview block agent responses,B,,borderline
+47,family:code_quality_regression,187030,Models hallucinating capabilities & breaking system state (+ Backup difficulties),T,,correct
+48,family:code_quality_regression,117865,[Degraded performance] the agent is constantly forgetting context and it keeps making bugs,T,,correct
+49,family:code_quality_regression,183115,Severe latency regression / TTFT spike on Gemini 3.8 Flash (High),B,,borderline
+50,family:code_quality_regression,202309,[Bug] Antigravity Desktop … Severe Model Degradation & Execution Errors,T,,correct
+51,B:NOISE,170698,Unable to create specific folder rules,F,,wrong
+52,B:NOISE,138851,Antigravity Pro - Your IDE is literally unusable,F,,wrong
+53,B:NOISE,148016,Can we add option of main agent and sub agents? So each LLM model could be different,F,,wrong
+54,B:NOISE,200288,"Antigravity ""No Model Selected"" and Indefinite ""Loading Models"" after PC Sleep resume",F,,wrong
+55,B:NOISE,131736,Antigravity gets automatically uninstalled,F,,wrong
+56,B:NOISE,137051,Another item has been added to the list of things we paid for and ended up being disappointed with,F,,wrong
+57,B:NOISE,202354,Subject: Unable to complete Google account verification using China Mobile,F,,wrong
+58,B:NOISE,174491,Antigravity is now butchering my entire project no matter what constraints are placed on it,F,,wrong
+59,B:NOISE,168429,How can I completely opt out of the use of my data for model training?,F,,wrong
+60,B:NOISE,177586,Creacion de projecto,T,Asks for project feedback; genuinely unrelated,correct
+61,B:NOISE,139109,Conversation history disappearing into thin air,F,,wrong
+62,B:NOISE,140779,Antigravity keeps on showing high traffic on servers!,F,,wrong
+63,C:workaround,130670,Antigravity IDE Fails with Roblox studio,F,"Only asks ""did you find a workaround""",wrong
+64,C:workaround,132483,Log in problem for pro account,B,,borderline
+65,C:workaround,189452,Antigravity Extension Stuck on “Working…” in Visual Studio 2026,F,Another report of the same issue,wrong
+66,C:workaround,132601,"Antigravity thing Im a free user, but Im pro",F,,wrong
+67,C:workaround,189006,Gemini models completely missing from model selector (Google AI Pro) – Client work stuck,B,,borderline
+68,C:workaround,143243,Bug - TypeError in Workspace Project Selection,T,,correct
+69,C:workaround,132564,Antigravity login and Handshake Failure and Incorrect GCH Project ID Prompt,T,,correct
+70,C:workaround,203313,"[Windows] Generated .cmd/.bat wrappers (agy-node.cmd & agentapi.bat) use LF (\n) instead of CRLF (\r\n), break",T,,correct
+71,C:workaround,130862,Quota issue for BOTH Gemini and Claude models,F,Boilerplate from a staff quota announcement,wrong
+72,C:workaround,204832,Chat input freezes / stops accepting keyboard input in specific conversations on macOS (resolved by switching ,T,,correct
+73,C:workaround,180365,The IDE user interface and editor fonts render noticeably blurry and out of focus under default GPU accelerati,B,,borderline
+74,C:workaround,176888,Agent not follow hard constraint,T,,correct
+75,D:resolution,114550,Error in Antigravity - Not Generating Commit Message,T,,correct
+76,D:resolution,125691,"""Always Proceed"" is not working for ""Terminal Command Auto Execution"" setting",T,,correct
+77,D:resolution,117861,Bug Report: Destructive Restore/Undo Behavior in AntiGravity,T,,correct
+78,D:resolution,122093,How can I wipe out Antigravity config to start fresh?,T,,correct
+79,D:resolution,111865,Subscription Recognition Issue: Antigravity App Limited to Free Tier,T,,correct
+80,D:resolution,116043,Paid Subscription not recognized - Stuck on Free Tier,T,,correct
+81,D:resolution,118196,[MCP Store] Update Supabase MCP listing to use remote server,T,,correct
+82,D:resolution,114367,[BUG in Google Antigravity] Claude models fail with “Agent execution terminated” error when Firebase MCP Tool ,T,,correct
+83,D:resolution,113739,"Antigravity Eligibility Error for Google AI Pro Family Member (Region Supported, Age Verified)",T,,correct
+84,D:resolution,125157,"Terminal Run command set to ""Always run"" but always asks me for permission",T,,correct

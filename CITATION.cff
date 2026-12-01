@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you cite this report or its data, use the metadata below."
+title: "The Designated Channel: 375 Days in the Antigravity Category"
+abstract: "A complete crawl of the Antigravity category of the Build with Google AI Forum (8,179 topics, 34,309 posts, 2025-11-20 to 2026-11-30), measuring issue persistence, response coverage, resolution closure, posting continuity by identity tier, and the allocation of response across channels."
+authors:
+  - given-names: Brinton
+    family-names: Sran
+    alias: BrintonS1337
+date-released: "2026-12-01"
+version: "1.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/BrintonS1337/antigravity-designated-channel"
+url: "https://github.com/BrintonS1337/antigravity-designated-channel"
+keywords:
+  - Antigravity
+  - Google AI
+  - forum analysis
+  - response coverage
+  - terms of service
+  - data audit
